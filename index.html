@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+    <title>Fetch Joke</title>
+  </head>
+  <body>
+    <div class="joke-wrapper">
+      <h1>Random Joke</h1>
+      <p class="text">Click the button to fetch a fresh one.</p>
+      
+      <button onclick="onFetch()">Fetch joke</button>
+      
+      <p class="text question" style="display: none;">No joke yet</p>
+      <p class="text result" style="display: none;">No joke yet</p>
+      
+      <p class="error" style="display: none;">Could not fetch a joke. Try again.</p>
+      <a href="#" style="display: none;">Try again</a>
+      
+    </div>
+    <script src="index.js" defer></script>
+  </body>
+</html>
